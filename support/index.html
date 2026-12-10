@@ -3,7 +3,7 @@
 <title>Rescapade Support</title><link rel="stylesheet" href="../style.css"></head>
 <body><main>
 <h1>Rescapade Support</h1><p class="muted">Questions, bugs and ideas</p>
-<p>The fastest way to reach us is to <a href="https://github.com/kburakf/bambum-site/issues">open an issue</a>. Tell us your device, your iOS version and your Rescapade version (Options shows it), and what you expected to happen.</p>
+<p>Write to us at <span class="mail" data-u="hello" data-d="baseflow.ee">hello [at] baseflow [dot] ee</span>. You can also <a href="https://github.com/kburakf/bambum-site/issues">open an issue</a> on GitHub. Tell us your device, your iOS version and your Rescapade version (Options shows it), and what you expected to happen.</p>
 <h2>How do I learn the rules?</h2>
 <p>Open Options and choose How to play.</p>
 <h2>How do I turn off sound or vibration?</h2>
@@ -15,4 +15,4 @@
 <h2>Does Rescapade collect data?</h2>
 <p>No. See the <a href="../privacy/">Privacy Policy</a>.</p>
 <nav><a href="../">Rescapade</a><a href="../support/">Support</a><a href="../privacy/">Privacy Policy</a></nav>
-</main></body></html>
+</main><script>document.querySelectorAll(".mail").forEach(function(el){var a=document.createElement("a");a.href="mail"+"to:"+el.dataset.u+"@"+el.dataset.d;a.textContent=el.dataset.u+"@"+el.dataset.d;el.replaceWith(a);});</script></body></html>
